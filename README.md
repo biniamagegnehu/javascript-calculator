@@ -19,12 +19,6 @@ This project demonstrates fundamental frontend development concepts, including i
 - CSS3 – Styling and responsive layout.
 - JavaScript – Calculator functionality and interactions.
 
-## 📸 Screenshots
-
-Add your actual project screenshot here:
-
-![JavaScript Calculator](screenshots/calculator.png)
-
 ## 📂 Project Structure
 
 ```text
