@@ -69,7 +69,7 @@ No backend server is required for this basic frontend project.
 Full-Stack Developer | Web & App Developer | Video Editor
 
 - GitHub: https://github.com/biniamagegnehu
-- Portfolio: https://biniamagegnehu.github.io/my-portfolio/
+- Portfolio:https://biniamagegnehu.github.io/javascript-calculator
 - Email: biniamagegnehu95@gmail.com
 
 ---
